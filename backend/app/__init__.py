@@ -1,0 +1,1 @@
+"""BarberPOS Backend Application Package"""
